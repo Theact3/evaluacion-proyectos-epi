@@ -9,6 +9,7 @@ Material para la prueba recuperativa del viernes 11 de diciembre de 2026.
 | [03_Resolucion_Prueba2.md](03_Resolucion_Prueba2.md) | Resolución de la Prueba 2 (flujo de caja Help Desk, VAN, TIR, PRC) |
 | [04_Ensayos_Practica.md](04_Ensayos_Practica.md) | Ensayos de práctica A, B y C |
 | [05_Pautas_Ensayos.md](05_Pautas_Ensayos.md) | Pautas de los ensayos |
+| [06_Resolucion_Recuperativa.md](06_Resolucion_Recuperativa.md) | Resolución Prueba Recuperativa 2026-I (empresa TI: UF con inflación, dólar, capital de trabajo por anticipos, préstamo con gracia, VAN/TIR/PRC) |
 | [md/](md/) | Apuntes del curso y pruebas convertidos a Markdown |
 | [calculos/](calculos/) | Scripts en Python que calculan y verifican los resultados |
 
@@ -17,4 +18,5 @@ Para correr los scripts:
 ```
 python -X utf8 calculos/resolver_pruebas.py
 python -X utf8 calculos/resolver_ensayos.py
+python -X utf8 calculos/resolver_recuperativa.py   # requiere: pip install numpy-financial
 ```
