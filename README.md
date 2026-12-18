@@ -11,6 +11,7 @@ Material para la prueba recuperativa del viernes 11 de diciembre de 2026.
 | [05_Pautas_Ensayos.md](05_Pautas_Ensayos.md) | Pautas de los ensayos |
 | [06_Resolucion_Examen_2026_I.md](06_Resolucion_Examen_2026_I.md) | Resolución explicada del Examen 2026-I (flujo fábrica de sillas, contabilidad, teoría) |
 | [06_Resolucion_Recuperativa.md](06_Resolucion_Recuperativa.md) | Resolución Prueba Recuperativa 2026-I (empresa TI: UF con inflación, dólar, capital de trabajo por anticipos, préstamo con gracia, VAN/TIR/PRC) |
+| [07_Resolucion_Examen_2025_I.md](07_Resolucion_Examen_2025_I.md) | Resolución paso a paso del Examen 2025-I (UTEM nuevas carreras: cohortes de alumnos, créditos CORFO y bancario, VAN paso a paso) |
 | [md/](md/) | Apuntes del curso y pruebas convertidos a Markdown |
 | [calculos/](calculos/) | Scripts en Python que calculan y verifican los resultados |
 
@@ -20,5 +21,6 @@ Para correr los scripts:
 python -X utf8 calculos/resolver_pruebas.py
 python -X utf8 calculos/resolver_ensayos.py
 python -X utf8 calculos/resolver_examen.py
+python -X utf8 calculos/resolver_examen_2025.py
 python -X utf8 calculos/resolver_recuperativa.py   # requiere: pip install numpy-financial
 ```
